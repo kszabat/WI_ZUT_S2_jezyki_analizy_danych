@@ -1,0 +1,18 @@
+Uwaga przed rozpoczeciem zadania prosze skonfigurować środowisko wirtualne -python-venv
+Doinstalować pakiety wskazane w pliku analiza_danych_shapely_w1.ipynb
+Sugeruję pracę w Visual Code Studio
+ 
+Zadania:
+ 
+Ocena dostateczna
+Zaimportuj plik „budynki_multi.csv” do SHAPELY. Zauważ, że geometria znajduje się w kolumnie ‘wkt_geom’. Wykorzystaj funkcję „wkt_loads”.  
+Zmień układ współrzędnych  warstwy budynki z EPSG:2180 do EPSG:4326 (sprawdź układ współrzędnych przed i po transformacji za pomocą SHAPELY)
+Oblicz sumaryczną powierzchnię budynków z pliku csv w klasach (AREA)
+ 
+2.  ocena dobra
+Na podstawie danych z wykładu, zwizualizuj mapę wektorową w matplotlib na podstawie pliku budynki_multi.csv.  
+Uwaga!!!! Każda klas rodzaju budynku innym kolorem. Sprawdź dane.
+ 
+5. ocena bardzo dobra  
+ 
+W zasięgu warstwy budynki_multi.csv wygeneruj 100 losowych punktów za pomocą numpy, a następnie sprawdź czy  wygenerowany punkt punkt znajduje się wewnątrz czy na zewnątrz budynku (poligonu  - True, False). Dane zwróć do pandas dataframe.
