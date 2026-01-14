@@ -1,3 +1,5 @@
+# source geojad/bin/activate
+
 Uwaga przed rozpoczeciem zadania prosze skonfigurować środowisko wirtualne -python-venv
 Doinstalować pakiety wskazane w pliku analiza_danych_shapely_w1.ipynb
 Sugeruję pracę w Visual Code Studio
