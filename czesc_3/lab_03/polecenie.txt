@@ -1,11 +1,3 @@
-Celem ćwiczeń jest zapoznanie się z podstawową funkcjonalnością języka PYTHON i biblioteki FOLIUM, która ułatwia kreowanie map dynamicznych ze źródeł plikowych i baz danych.
-
-Zadanie
-
-Ocena dostateczna:
-Na podstawie points.csv dokonaj geokodowania (reverse geocoding), za pomocą wybranego serwera. Zwróć dane do tabeli w układzie X | Y| zgeokodowany adres
-Zwizualizuj punkty na mapie w aplikacji folium
-
 Ocena dobra:
 Za pomocą aplikacji folium podłącz wybraną warstwę WMS z serwera https://www.bdl.lasy.gov.pl/portal/uslugi-mapowe-ogc
 

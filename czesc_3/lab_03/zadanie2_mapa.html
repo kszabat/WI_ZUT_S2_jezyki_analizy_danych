@@ -17,7 +17,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_796518692e541fd33ab18c3d05fde983 {
+                #map_91e989caa4794b95ac2112e052e06dd9 {
                     position: relative;
                     width: 100.0%;
                     height: 100.0%;
@@ -55,23 +55,22 @@
     
     
     <div style="position: fixed; 
-     bottom: 50px; left: 50px; width: 150px; height: 90px; 
+     bottom: 50px; left: 50px; width: 180px; height: 110px; 
      border:2px solid grey; z-index:9999; font-size:14px;
      background-color:white; opacity: 0.8; padding: 10px;">
-        <b>Legenda</b><br>
-        <i style="background:green; width:10px; height:10px; display:inline-block;"></i> Las<br>
-        <i style="background:blue; width:10px; height:10px; display:inline-block;"></i> Woda<br>
-        <small>Bank Danych o Lasach</small>
+        <b>Legenda (Dojazdy)</b><br>
+        <i style="background:red; width:20px; height:3px; display:inline-block;"></i> Dojazd pożarowy<br>
+        <small>Źródło: BDL</small>
     </div>
     
-            <div class="folium-map" id="map_796518692e541fd33ab18c3d05fde983" ></div>
+            <div class="folium-map" id="map_91e989caa4794b95ac2112e052e06dd9" ></div>
         
 </body>
 <script>
     
     
-            var map_796518692e541fd33ab18c3d05fde983 = L.map(
-                "map_796518692e541fd33ab18c3d05fde983",
+            var map_91e989caa4794b95ac2112e052e06dd9 = L.map(
+                "map_91e989caa4794b95ac2112e052e06dd9",
                 {
                     center: [52.0, 19.0],
                     crs: L.CRS.EPSG3857,
@@ -83,13 +82,13 @@
 
                 }
             );
-            L.control.scale().addTo(map_796518692e541fd33ab18c3d05fde983);
+            L.control.scale().addTo(map_91e989caa4794b95ac2112e052e06dd9);
 
             
 
         
     
-            var tile_layer_2061dbe24c37aef0582942cbb25ec5b5 = L.tileLayer(
+            var tile_layer_171e7f3ddd1c0092c55358d7a5e64c69 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -106,19 +105,19 @@
             );
         
     
-            tile_layer_2061dbe24c37aef0582942cbb25ec5b5.addTo(map_796518692e541fd33ab18c3d05fde983);
+            tile_layer_171e7f3ddd1c0092c55358d7a5e64c69.addTo(map_91e989caa4794b95ac2112e052e06dd9);
         
     
-            var macro_element_bdc460b241ca03f3b038d3f3bc4c9f17 = L.tileLayer.wms(
-                "https://mapserver.bdl.lasy.gov.pl/ArcGIS/services/WMS_BDL_Mapa_turystyczna/MapServer/WMSServer",
-                {"attribution": "BDL", "format": "image/jpeg", "layers": "0", "styles": "", "transparent": true, "version": "1.1.1"}
+            var macro_element_6ecc074854f0cdf14b2028205d0fc309 = L.tileLayer.wms(
+                "https://mapserver.bdl.lasy.gov.pl/ArcGIS/services/WMS_BDL_dojazdy_pozarowe/MapServer/WMSServer",
+                {"attribution": "BDL", "format": "image/png", "layers": "0", "styles": "", "transparent": true, "version": "1.1.1"}
             );
         
     
-            macro_element_bdc460b241ca03f3b038d3f3bc4c9f17.addTo(map_796518692e541fd33ab18c3d05fde983);
+            macro_element_6ecc074854f0cdf14b2028205d0fc309.addTo(map_91e989caa4794b95ac2112e052e06dd9);
         
     
-            var tile_layer_0b78a5722a9e66a62737c3ee0532a8ef = L.tileLayer(
+            var tile_layer_3ca778a0662e58114d22b36a9a362270 = L.tileLayer(
                 "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
                 {
   "minZoom": 0,
@@ -135,27 +134,26 @@
             );
         
     
-            tile_layer_0b78a5722a9e66a62737c3ee0532a8ef.addTo(map_796518692e541fd33ab18c3d05fde983);
+            tile_layer_3ca778a0662e58114d22b36a9a362270.addTo(map_91e989caa4794b95ac2112e052e06dd9);
         
     
-            var layer_control_9f75281fb1673bb035ae4b2fcb2dcf26_layers = {
+            var layer_control_d9a7f33046ce2c8a38c98b049895e73e_layers = {
                 base_layers : {
-                    "openstreetmap" : tile_layer_2061dbe24c37aef0582942cbb25ec5b5,
-                    "OpenStreetMap" : tile_layer_0b78a5722a9e66a62737c3ee0532a8ef,
+                    "openstreetmap" : tile_layer_3ca778a0662e58114d22b36a9a362270,
                 },
                 overlays :  {
-                    "BDL - mapa turystyczna" : macro_element_bdc460b241ca03f3b038d3f3bc4c9f17,
+                    "BDL - mapa turystyczna" : macro_element_6ecc074854f0cdf14b2028205d0fc309,
                 },
             };
-            let layer_control_9f75281fb1673bb035ae4b2fcb2dcf26 = L.control.layers(
-                layer_control_9f75281fb1673bb035ae4b2fcb2dcf26_layers.base_layers,
-                layer_control_9f75281fb1673bb035ae4b2fcb2dcf26_layers.overlays,
+            let layer_control_d9a7f33046ce2c8a38c98b049895e73e = L.control.layers(
+                layer_control_d9a7f33046ce2c8a38c98b049895e73e_layers.base_layers,
+                layer_control_d9a7f33046ce2c8a38c98b049895e73e_layers.overlays,
                 {
   "position": "topright",
   "collapsed": true,
   "autoZIndex": true,
 }
-            ).addTo(map_796518692e541fd33ab18c3d05fde983);
+            ).addTo(map_91e989caa4794b95ac2112e052e06dd9);
 
         
 </script>
